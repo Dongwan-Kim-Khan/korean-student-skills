@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">자소서 첨삭의 다섯 단계</title>
+  <desc id="desc">조건 확인, 재료 모으기, 뼈대 검수, 문장 검수, 기계 점검 순서로 진행한다. 마지막 단계는 jaso_check.py가 분량과 블라인드 단어를 확인한다.</desc>
+  <defs>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 1 L9 5 L0 9 z" fill="#14213D"/></marker>
+  </defs>
+  <rect width="1200" height="300" rx="28" fill="#FBF8F1"/>
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif">
+    <g font-size="23" font-weight="800" fill="#14213D">
+      <rect x="36" y="50" width="196" height="150" rx="14" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+      <rect x="260" y="50" width="196" height="150" rx="14" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+      <rect x="484" y="50" width="196" height="150" rx="14" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+      <rect x="708" y="50" width="196" height="150" rx="14" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+      <rect x="932" y="50" width="232" height="150" rx="14" fill="#14213D"/>
+      <circle cx="64" cy="50" r="20" fill="#FFE45E" stroke="#14213D" stroke-width="2"/><text x="64" y="58" font-size="22" text-anchor="middle">1</text>
+      <circle cx="288" cy="50" r="20" fill="#FFE45E" stroke="#14213D" stroke-width="2"/><text x="288" y="58" font-size="22" text-anchor="middle">2</text>
+      <circle cx="512" cy="50" r="20" fill="#FFE45E" stroke="#14213D" stroke-width="2"/><text x="512" y="58" font-size="22" text-anchor="middle">3</text>
+      <circle cx="736" cy="50" r="20" fill="#FFE45E" stroke="#14213D" stroke-width="2"/><text x="736" y="58" font-size="22" text-anchor="middle">4</text>
+      <circle cx="960" cy="50" r="20" fill="#FFE45E" stroke="#14213D" stroke-width="2"/><text x="960" y="58" font-size="22" text-anchor="middle">5</text>
+      <text x="134" y="112" text-anchor="middle">조건 확인</text>
+      <text x="358" y="112" text-anchor="middle">재료 모으기</text>
+      <text x="582" y="112" text-anchor="middle">뼈대 검수</text>
+      <text x="806" y="112" text-anchor="middle">문장 검수</text>
+      <text x="1048" y="112" text-anchor="middle" fill="#FFFFFF">기계 점검</text>
+    </g>
+    <g font-size="20" fill="#3B4252" text-anchor="middle">
+      <text x="134" y="150">문항·분량·마감</text><text x="134" y="180">공식 화면에서</text>
+      <text x="358" y="150">사실만, 근거와</text><text x="358" y="180">함께 표로</text>
+      <text x="582" y="150">큰 가닥 먼저,</text><text x="582" y="180">문장은 나중에</text>
+      <text x="806" y="150">처음 읽는 사람</text><text x="806" y="180">기준으로</text>
+      <text x="1048" y="150" fill="#C9D3E6" font-size="18" font-family="ui-monospace,Consolas,monospace">jaso_check.py</text><text x="1048" y="180" fill="#FFFFFF">바이트 · 블라인드</text>
+    </g>
+    <path d="M232 125 H256" stroke="#14213D" stroke-width="2.5" marker-end="url(#ar)"/>
+    <path d="M456 125 H480" stroke="#14213D" stroke-width="2.5" marker-end="url(#ar)"/>
+    <path d="M680 125 H704" stroke="#14213D" stroke-width="2.5" marker-end="url(#ar)"/>
+    <path d="M904 125 H928" stroke="#14213D" stroke-width="2.5" marker-end="url(#ar)"/>
+    <text x="36" y="250" font-size="22" font-weight="700" fill="#D62839">본문은 사용자가 “넣어 줘”라고 할 때만 바꾸고, 이전 버전은 남겨요.</text>
+  </g>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">법학 OX 노트의 구성</title>
+  <desc id="desc">수업 녹음, 칠판 사진, 학교 도서관 판례 DB 세 가지를 합쳐 노트를 만들고, OX 문제 쪽과 정답 쪽을 서로 다른 페이지로 나눈다.</desc>
+  <defs>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 1 L9 5 L0 9 z" fill="#14213D"/></marker>
+  </defs>
+  <rect width="1200" height="360" rx="28" fill="#FBF8F1"/>
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif">
+    <rect x="40" y="40" width="300" height="76" rx="14" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+    <text x="64" y="86" font-size="24" font-weight="800" fill="#14213D">1 수업 녹음 전사본</text>
+    <rect x="40" y="142" width="300" height="76" rx="14" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+    <text x="64" y="188" font-size="24" font-weight="800" fill="#14213D">2 칠판·판서 사진</text>
+    <rect x="40" y="244" width="300" height="76" rx="14" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+    <text x="64" y="290" font-size="24" font-weight="800" fill="#14213D">3 도서관 판례 DB</text>
+    <path d="M340 78 H380 V180" fill="none" stroke="#14213D" stroke-width="2.5"/>
+    <path d="M340 180 H410" fill="none" stroke="#14213D" stroke-width="2.5" marker-end="url(#ar)"/>
+    <path d="M340 282 H380 V180" fill="none" stroke="#14213D" stroke-width="2.5"/>
+
+    <!-- 문제 쪽 -->
+    <rect x="420" y="40" width="340" height="280" rx="14" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+    <text x="444" y="82" font-size="24" font-weight="800" fill="#14213D">문제 쪽</text>
+    <text x="444" y="114" font-size="20" fill="#3B4252">셀프 테스트 OX 20~25문항</text>
+    <g font-size="20" font-weight="700" fill="#14213D">
+      <text x="444" y="160">1.</text><rect x="486" y="138" width="40" height="30" rx="6" fill="none" stroke="#14213D" stroke-width="2"/><rect x="540" y="138" width="40" height="30" rx="6" fill="none" stroke="#14213D" stroke-width="2"/>
+      <text x="499" y="160">O</text><text x="553" y="160">X</text>
+      <text x="444" y="208">2.</text><rect x="486" y="186" width="40" height="30" rx="6" fill="none" stroke="#14213D" stroke-width="2"/><rect x="540" y="186" width="40" height="30" rx="6" fill="none" stroke="#14213D" stroke-width="2"/>
+      <text x="499" y="208">O</text><text x="553" y="208">X</text>
+      <text x="444" y="256">3.</text><rect x="486" y="234" width="40" height="30" rx="6" fill="none" stroke="#14213D" stroke-width="2"/><rect x="540" y="234" width="40" height="30" rx="6" fill="none" stroke="#14213D" stroke-width="2"/>
+      <text x="499" y="256">O</text><text x="553" y="256">X</text>
+    </g>
+    <text x="444" y="298" font-size="20" font-weight="700" fill="#D62839">정답은 보이지 않아요</text>
+
+    <!-- 쪽 나눔 -->
+    <path d="M800 70 V290" stroke="#D62839" stroke-width="3" stroke-dasharray="3 10" stroke-linecap="round"/>
+    <rect x="768" y="150" width="64" height="40" rx="20" fill="#D62839"/>
+    <text x="800" y="178" font-size="20" font-weight="800" fill="#FFFFFF" text-anchor="middle">쪽</text>
+
+    <!-- 정답 쪽 -->
+    <rect x="840" y="40" width="320" height="280" rx="14" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+    <text x="864" y="82" font-size="24" font-weight="800" fill="#14213D">정답 쪽</text>
+    <text x="864" y="114" font-size="20" fill="#3B4252">정답 + 근거 한 줄</text>
+    <rect x="864" y="136" width="272" height="44" rx="8" fill="#EEF1F5"/>
+    <text x="880" y="165" font-size="20" font-family="ui-monospace,Consolas,monospace" fill="#475569">전사 12:41</text>
+    <rect x="864" y="192" width="272" height="44" rx="8" fill="#EEF1F5"/>
+    <text x="880" y="221" font-size="20" font-family="ui-monospace,Consolas,monospace" fill="#475569">사건번호 · 선고일</text>
+    <text x="864" y="276" font-size="20" fill="#3B4252">확인 못 한 것은</text>
+    <text x="864" y="304" font-size="20" font-weight="700" fill="#B42318">“확인 필요”로 남겨요</text>
+  </g>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">강의 학습노트 만드는 순서</title>
+  <desc id="desc">녹음 전사본과 슬라이드·교재 자료를 읽어 HTML 학습노트를 쓰고, 인용 검사기로 교수 인용이 녹음에 있는지 확인한 뒤, 통과하면 A4 PDF로 만든다. 검사에서 걸리면 노트를 고치고 다시 검사한다.</desc>
+  <defs>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 1 L9 5 L0 9 z" fill="#14213D"/></marker>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 1 L9 5 L0 9 z" fill="#D62839"/></marker>
+  </defs>
+  <rect width="1200" height="420" rx="28" fill="#FBF8F1"/>
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif">
+
+    <!-- 입력 -->
+    <rect x="40" y="62" width="230" height="110" rx="14" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+    <text x="64" y="102" font-size="24" font-weight="800" fill="#14213D">녹음 전사본</text>
+    <text x="64" y="140" font-size="18" font-family="ui-monospace,Consolas,monospace" fill="#6B7280">raw/records/</text>
+    <rect x="40" y="196" width="230" height="110" rx="14" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+    <text x="64" y="236" font-size="24" font-weight="800" fill="#14213D">슬라이드·교재</text>
+    <text x="64" y="274" font-size="18" font-family="ui-monospace,Consolas,monospace" fill="#6B7280">raw/notes/</text>
+    <path d="M270 117 H296 V190" fill="none" stroke="#14213D" stroke-width="2.5"/>
+    <path d="M270 251 H296 V190 H318" fill="none" stroke="#14213D" stroke-width="2.5" marker-end="url(#ar)"/>
+
+    <!-- 노트 -->
+    <rect x="320" y="62" width="240" height="244" rx="14" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+    <text x="344" y="102" font-size="24" font-weight="800" fill="#14213D">HTML 노트</text>
+    <text x="344" y="134" font-size="20" fill="#3B4252">1쪽 요약 · 주제 카드</text>
+    <text x="344" y="164" font-size="20" fill="#3B4252">문제 쪽 → <tspan fill="#D62839" font-weight="800">정답 쪽</tspan></text>
+    <text x="344" y="194" font-size="20" fill="#3B4252">암기 카드 · 출처</text>
+    <rect x="344" y="220" width="192" height="64" rx="10" fill="#FFF4E0" stroke="#F2B65E"/>
+    <text x="440" y="248" font-size="20" font-weight="700" fill="#B45309" text-anchor="middle">교수 발언마다</text>
+    <text x="440" y="274" font-size="20" font-weight="700" fill="#B45309" text-anchor="middle">타임스탬프</text>
+    <path d="M560 184 H606" fill="none" stroke="#14213D" stroke-width="2.5" marker-end="url(#ar)"/>
+
+    <!-- 검사기 -->
+    <rect x="610" y="62" width="270" height="244" rx="14" fill="#14213D"/>
+    <text x="634" y="102" font-size="24" font-weight="800" fill="#FFFFFF">인용 검사기</text>
+    <text x="634" y="132" font-size="18" font-family="ui-monospace,Consolas,monospace" fill="#C9D3E6">check_note_quotes.py</text>
+    <rect x="634" y="154" width="86" height="34" rx="8" fill="#E8F6EC"/>
+    <text x="677" y="178" font-size="20" font-weight="700" fill="#15803D" text-anchor="middle">원문</text>
+    <rect x="730" y="154" width="126" height="34" rx="8" fill="#FFF4E0"/>
+    <text x="793" y="178" font-size="20" font-weight="700" fill="#B45309" text-anchor="middle">각색</text>
+    <rect x="634" y="200" width="222" height="34" rx="8" fill="#FDECEA"/>
+    <text x="745" y="224" font-size="20" font-weight="700" fill="#B42318" text-anchor="middle">녹음에서 못 찾음</text>
+    <text x="634" y="276" font-size="20" fill="#FFFFFF">걸린 것이 0개가 될 때까지</text>
+    <path d="M880 184 H926" fill="none" stroke="#14213D" stroke-width="2.5" marker-end="url(#ar)"/>
+
+    <!-- 출력 -->
+    <rect x="930" y="62" width="230" height="244" rx="14" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+    <text x="954" y="102" font-size="24" font-weight="800" fill="#14213D">A4 PDF</text>
+    <text x="954" y="134" font-size="18" font-family="ui-monospace,Consolas,monospace" fill="#6B7280">render_note_html.py</text>
+    <rect x="978" y="156" width="92" height="120" rx="6" fill="#F6F8FB" stroke="#9AA4B5" stroke-width="2"/>
+    <rect x="990" y="172" width="68" height="8" rx="3" fill="#1F3A68"/>
+    <rect x="990" y="192" width="50" height="6" rx="3" fill="#C9D0DB"/>
+    <rect x="990" y="208" width="60" height="6" rx="3" fill="#C9D0DB"/>
+    <rect x="990" y="224" width="44" height="6" rx="3" fill="#C9D0DB"/>
+    <rect x="990" y="244" width="68" height="20" rx="4" fill="#FFF4E0" stroke="#F2B65E"/>
+
+    <!-- 되돌림 -->
+    <path d="M745 306 V392 H440 V310" fill="none" stroke="#D62839" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#arr)"/>
+    <text x="466" y="372" font-size="22" font-weight="700" fill="#D62839">걸리면 고쳐서 다시 검사</text>
+  </g>
+</svg>

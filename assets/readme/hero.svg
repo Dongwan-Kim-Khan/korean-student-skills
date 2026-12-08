@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <title id="title">korean-student-skills</title>
+  <desc id="desc">클로드 코드와 안티그래비티용 대학생 스킬 3종. 강의 학습노트, 법학 OX 모의시험, 자소서 첨삭. 오른쪽은 가상 예시로, 녹음에 있는 문장은 원문 확인, 녹음에서 못 찾은 문장은 빨간 펜으로 표시하는 인용 검사 화면이다.</desc>
+  <defs>
+    <pattern id="rule" width="40" height="34" patternUnits="userSpaceOnUse">
+      <rect y="33" width="40" height="1.5" fill="#E6DFCD"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="400" rx="28" fill="#FBF8F1"/>
+  <rect width="1200" height="400" rx="28" fill="url(#rule)"/>
+  <rect x="78" y="0" width="3" height="400" fill="#E9A3A9"/>
+
+  <g id="title-block" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif">
+    <rect x="112" y="46" width="380" height="42" rx="21" fill="#14213D"/>
+    <text x="134" y="75" font-size="21" font-weight="700" fill="#FFFFFF">클로드 코드 · 안티그래비티 스킬</text>
+
+    <text x="110" y="168" font-size="54" font-weight="900" fill="#14213D" letter-spacing="-1.5">녹음은 원문대로,</text>
+    <text x="110" y="238" font-size="54" font-weight="900" fill="#14213D" letter-spacing="-1.5">자소서는 사실대로.</text>
+    <rect x="112" y="248" width="196" height="14" rx="3" fill="#FFE45E" opacity="0.85"/>
+    <path d="M112 270 q12 -9 24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0" fill="none" stroke="#D62839" stroke-width="3.2" stroke-linecap="round"/>
+
+    <text x="112" y="318" font-size="26" font-weight="700" fill="#3B4252">강의 노트 · 법학 OX · 자소서 첨삭</text>
+    <text x="112" y="356" font-size="22" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#6B7280">korean-student-skills</text>
+  </g>
+
+  <g id="sample-sheet" transform="rotate(1.6 900 200)" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif">
+    <rect x="662" y="46" width="478" height="308" rx="16" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+    <rect x="662" y="46" width="478" height="50" rx="16" fill="#14213D"/>
+    <rect x="662" y="80" width="478" height="16" fill="#14213D"/>
+    <text x="686" y="79" font-size="21" font-weight="700" fill="#FFFFFF">인용 검사</text>
+    <text x="1116" y="79" font-size="19" font-weight="700" fill="#FFE45E" text-anchor="end">가상 예시</text>
+
+    <!-- 항목 1 -->
+    <rect x="686" y="118" width="76" height="30" rx="6" fill="#EEF1F5"/>
+    <text x="724" y="140" font-size="19" font-family="ui-monospace,Consolas,monospace" fill="#475569" text-anchor="middle">12:41</text>
+    <rect x="774" y="118" width="94" height="30" rx="6" fill="#E8F6EC" stroke="#9FD3AE"/>
+    <text x="821" y="140" font-size="19" font-weight="700" fill="#15803D" text-anchor="middle">원문</text>
+    <text x="686" y="184" font-size="22" font-weight="600" fill="#1D2330">“이 요건이 빠지면 성립이 어렵습니다”</text>
+    <path d="M1072 128 l10 11 l20 -24" fill="none" stroke="#15803D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="686" y="206" width="428" height="2" fill="#DDE2EA"/>
+
+    <!-- 항목 2 -->
+    <rect x="686" y="228" width="76" height="30" rx="6" fill="#EEF1F5"/>
+    <text x="724" y="250" font-size="19" font-family="ui-monospace,Consolas,monospace" fill="#475569" text-anchor="middle">31:07</text>
+    <rect x="774" y="228" width="170" height="30" rx="6" fill="#FDECEA" stroke="#F1A7A0"/>
+    <text x="859" y="250" font-size="19" font-weight="700" fill="#B42318" text-anchor="middle">녹음에서 못 찾음</text>
+    <text x="686" y="294" font-size="22" font-weight="600" fill="#1D2330">“무조건 외우세요, 절대 안 나옵니다”</text>
+    <path d="M686 302 q8 -7 16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0" fill="none" stroke="#D62839" stroke-width="2.6" stroke-linecap="round"/>
+    <text x="686" y="334" font-size="20" font-weight="700" fill="#D62839">→ 따옴표를 빼고 “요지:”로 고치기</text>
+  </g>
+</svg>
